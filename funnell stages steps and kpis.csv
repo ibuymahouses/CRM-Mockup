@@ -1,0 +1,15 @@
+﻿Funnel Stage_No,Funnel Stage,Step_ref_No,Step Name,KPI1,KPI2,KPI3,KPI4,KPI5
+0,Funnel Inputs,1,Account Planning,Multi-LOB Pursuit Plan,Pod engagement,Conversion Rate from initial outreach to closed deal,Account intel score (complete and recently-validated),
+0,Funnel Inputs,2,Programs,Conversion Rate of Program-generated initial outreach trigger to won deals,,,,
+0,Funnel Inputs,2,Systematic Outreach,Conversion Rate of Systematic outreach attempts from initial outreach to closed deal,,,,
+0,Funnel Inputs,3,Inbound Leads,Conversion Rate from inbound lead to closed deal,,,,
+1,Initial Outreach,5,Initial Outreach,"Outbound calls (volume, duration, quality)",Outbound emails,"LinkedIn outreach (volume, quality)",Initial pitch score,Conversion to scheduled meeting
+2,Structured Demand Gen Interactions / General Discovery,7,Structured Interaction,Use of prescribed collateral,Product / Solution messaging score,,,
+3,Targeted Discovery,12,"Discovery (Pain, Goals, Outcomes)",Specialists engaged,Cross-sell oppty’s ID’d,,,
+3,Targeted Discovery,13,Business Case / ROI Draft,Specialists engaged,Quality of ROI / TCO analysis,,,
+4,Solution Design,14,Solution Architecting,Solution outcomes tied to business value (TCO/ROI),Number of config iterations,,,
+5,Present and Defend,16,POC / POV,Conversion Rate from Present and Defend to Closed/Won,,,,
+4,Solution Design,17,Proposal Development,"Proposal score (readiness, completeness)",,,,
+5,Present and Defend,18,Negotiation and Defence,Special pricing requests,,,,
+6,Negotiate & Close,19,Contract and Procurement,,,,,
+6,Negotiate & Close,20,Closed / Won Handoff,Selling the portfolio,# Net new buyers,,,

@@ -1,0 +1,18 @@
+﻿Motion_ ID,Segment,Motion_Name,Buyer Type,LOB
+1,SB,Call center-like ‘Hunter’,New,CSG focus
+2,MB,R&D ‘Farm & Seed’,Existing,Mix
+3,MB,Field,Existing,ISG
+4,Public,Contract Vehicle Acquisition,New,Mix
+5,Public,‘Hunting’ and Expanding Share of Wallet once on the Contract Vehicle,Existing,Mix
+6,Public,Low-touch renewal (within contract vehicle),Existing,Mix
+7,ENT / DTS,True Acquisition,New,CSG
+8,ENT / DTS,True Acquisition,New,ISG
+9,ENT / DTS,LOB Acquisition,Existing,Server & Storage
+10,ENT / DTS,LOB Acquisition,Existing,CSG
+11,ENT / DTS,Velocity (<$100k deals),Existing,Mix
+12,ENT / DTS,<$1M deal / medium bid & renewal,Existing,Mix
+13,ENT / DTS,">$1M large bid (R&D, renewals)",Existing,CSG
+14,ENT / DTS,">$1M large bid (R&D, renewals)",Existing – Direct,Server & Storage
+15,ENT / DTS,">$1M large bid (R&D, renewals)",Existing – Channel ,Storage
+16,ENT / DTS,AI ENT Solutions,Existing,Server
+17,ENT / DTS,Server sales for AI Select customers,Existing,Server
